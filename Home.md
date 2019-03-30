@@ -7,3 +7,4 @@ We will try to update this page every week, so you can be up to date with our pr
 ## Progress reports
 ### [Report 1](https://github.com/jovanovic16942/CI-Project/wiki/Report-1)
 ### [Report 2](https://github.com/jovanovic16942/CI-Project/wiki/Report-2)
+### [Report 3](https://github.com/jovanovic16942/CI-Project/wiki/Report-3)
