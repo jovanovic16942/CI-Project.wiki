@@ -6,10 +6,10 @@ _Project started: 3. mar. 2019_
 Most of the game is created:
 * GUI
     * Mouse is chasing cheese, avoiding traps and puddles
-    * Water borders playing area on both sides and slows down the mouse
+    * Water is restricting playing area on both sides and slows down the mouse
     * Smooth player movement
-* Mouse gains energy and speed by eating more cheese, but slows down if he goes without a meal for too long
-* Object are generated 'at random', with some time and area restrictions
+* Mouse gains energy and speed by eating more cheese, but slows down if it goes without a meal for too long
+* Object are generated 'at random', with some area and time restrictions
 * This game is potentially endless, hence objects behind the mouse are deleted if they are out of the scene
 
 ## First week screenshot:
